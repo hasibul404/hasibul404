@@ -4,7 +4,7 @@
 Hi 👋, I'm **Hasibul Islam**, a Software Engineering student from Bangladesh 🇧🇩.
 
 - 🎓 Software Engineering Student
-- 🌱 Exploring **Artificial Intelligence & Machine Learning**
+- 🌱 Currently Exploring **Artificial Intelligence & Machine Learning**
 - 💻 Interested in **Software Development, Problem Solving & New Technologies**
 - 🚀 Portfolio: [hasibul.netlify.app](https://portfolio-of-hasibul.netlify.app/)
 - 📫 Email: **hasibulislam1337@gmail.com**
